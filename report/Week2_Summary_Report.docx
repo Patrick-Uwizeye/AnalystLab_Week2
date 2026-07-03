@@ -1,0 +1,45 @@
+# WEEK 2 SUMMARY REPORT  
+## Netflix Data Analysis Project
+
+---
+
+## 1. Introduction  
+This report presents analysis of the Netflix dataset as part of a Data Analytics Internship (Week 2).  
+The objective was to clean the dataset, perform EDA, and generate insights.
+
+---
+
+## 2. Dataset Overview  
+The dataset contains Netflix Movies and TV Shows with attributes such as title, type, country, release year, rating, and date added.
+
+---
+
+## 3. Data Cleaning  
+- Handled missing values  
+- Removed duplicates  
+- Standardized column names  
+- Converted date formats  
+- Ensured categorical consistency  
+
+---
+
+## 4. Exploratory Data Analysis  
+- Movies vs TV Shows distribution  
+- Content added over time  
+- Top producing countries  
+- Most common ratings  
+- Most common genres  
+
+---
+
+## 5. Key Insights  
+- Movies dominate Netflix content  
+- Content increased after 2015  
+- USA is the top producer  
+- TV-MA and TV-14 are most common ratings  
+- Drama is the leading genre  
+
+---
+
+## 6. Conclusion  
+The analysis provided meaningful insights into Netflix content trends and demonstrates core data analytics skills.
